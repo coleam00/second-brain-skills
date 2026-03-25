@@ -459,6 +459,10 @@ See `brands/dynamous/` for a complete example of a configured brand.
 
 ---
 
+## Related Projects
+
+- [Claude Code SDK](https://github.com/SeifBenayed/claude-code-sdk) — Open-source, provider-agnostic SDK (Node.js, Python, Go, Rust) implementing the Claude Code tool loop. Run second brain skills on any LLM provider — Anthropic, OpenAI, Google, Ollama, LM Studio, and more.
+
 ## Quick Start
 
 1. **For SOPs and documentation**: Use the SOP Creator directly - it works out of the box
